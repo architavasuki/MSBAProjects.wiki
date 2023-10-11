@@ -1,5 +1,3 @@
-Welcome to the MSBAProjects wiki!
-
 ***
 Welcome to the MSBA Projects Wiki!
 ***
